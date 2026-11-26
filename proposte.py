@@ -300,8 +300,8 @@ def proposte_app():
             
             fig_resp.update_traces(texttemplate='%{text}', textposition='outside')
             fig_resp.update_layout(
-                plot_bgcolor='#0e1117',
-                paper_bgcolor='#0e1117',
+                plot_bgcolor='rgba(0,0,0,0)',
+                paper_bgcolor='rgba(0,0,0,0)',
                 font={'color': 'white'},
                 xaxis={'title': dict(text='Numero Proposte', font=dict(color='white')), 'color': 'white', 'gridcolor': '#333333'},
                 yaxis={'title': dict(text='', font=dict(color='white')), 'color': 'white'},
