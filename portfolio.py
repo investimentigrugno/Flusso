@@ -394,8 +394,8 @@ def portfolio_tracker_app():
                         yaxis=dict(title='P&L (%)', showgrid=True, gridcolor='#333333', ticksuffix='%', color='white'),
                         hovermode='x unified',
                         height=600,
-                        plot_bgcolor='#0e1117',
-                        paper_bgcolor='#0e1117',
+                        plot_bgcolor='rgba(0,0,0,0)',
+                        paper_bgcolor='rgba(0,0,0,0)',
                         font=dict(color='white'),
                         barmode='relative'
                     )
@@ -470,8 +470,8 @@ def portfolio_tracker_app():
                             bgcolor='rgba(0,0,0,0.5)'
                         ),
                         height=600,
-                        plot_bgcolor='#0e1117',
-                        paper_bgcolor='#0e1117',
+                        plot_bgcolor='rgba(0,0,0,0)',
+                        paper_bgcolor='rgba(0,0,0,0)',
                         font=dict(color='white')
                     )
                     
